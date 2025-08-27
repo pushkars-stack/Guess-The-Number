@@ -1,20 +1,23 @@
-# Number Guess Game (PWA)
+# FCH Number Guess Game 🎮
 
-This is a simple **Progressive Web App (PWA)** game where the player thinks of a number between 1 and 100, 
-and the app guesses it.
+A fun PWA game where you think of a number (1–100), answer some card questions, and the app guesses it using math.
 
-## Features
-- PWA: Installable on mobile & desktop
-- Offline support with Service Worker
-- Custom FCH logo as app icon & watermark
+## 🚀 How to Deploy
 
-## How to Play
-1. Think of a number between 1 and 100.
-2. Look at the cards shown by the app.
-3. Answer whether your number appears in each card.
-4. The app will guess your number!
+### GitHub Pages
+1. Create a GitHub repo.
+2. Upload all files from this folder.
+3. Go to **Settings → Pages**, set branch to `main`.
+4. Open the link GitHub provides.
 
-## Deploy on GitHub Pages
-1. Upload these files to a GitHub repo.
-2. Enable **GitHub Pages** from repository Settings.
-3. Your game will be live at: `https://pushkar-stack/number_guess_game_repo/`
+### Netlify
+1. Go to [Netlify](https://app.netlify.com).
+2. Drag & drop this folder.
+3. Get instant live link.
+
+### Vercel
+1. Go to [Vercel](https://vercel.com).
+2. Import project, deploy.
+3. Share your live link.
+
+Enjoy the game! 🎉
